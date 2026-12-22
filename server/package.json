@@ -4,8 +4,8 @@
   "description": "Task management backend API",
   "main": "server.js",
   "scripts": {
-    "dev": "nodemon server.js",
-    "start": "node server.js"
+    "dev": "node initiate && nodemon server.js",
+    "start": "node initiate && node server.js"
   },
   "keywords": [],
   "author": "",
